@@ -1,0 +1,33 @@
+{"q":"duckdb latest version","cls":"en-tech-version","channel":"duckduckgo","count":10,"ms":4054,"quality":2,"evidence":"#1 release_calendar #2 github/releases #3 install 均官方域，前3条全权威"}
+{"q":"duckdb latest version","cls":"en-tech-version","channel":"parallel","count":10,"ms":1099,"quality":1,"evidence":"#1/#2 PyPI 官方但夹带页面导航正文；#3/#4 为旧版 0.7.0/0.10.0 混入"}
+{"q":"duckdb latest version","cls":"en-tech-version","channel":"searxng","count":0,"ms":15017,"quality":0,"evidence":"冷启超时 deadline(15000ms)，非通道质量"}
+{"q":"ripgrep 官方 仓库","cls":"zh-code","channel":"duckduckgo","count":10,"ms":1266,"quality":1,"evidence":"#1/#2 官方 GitHub，但 #3~#10 多为镜像站/CSDN/聚合站，官方仅占 2/10"}
+{"q":"ripgrep 官方 仓库","cls":"zh-code","channel":"parallel","count":10,"ms":1203,"quality":2,"evidence":"#1 PyPI #3 ripgrep.dev 官方下载 #5 GitHub #7 GitHub README #8/#10 conda/docs.rs，官方占比高"}
+{"q":"ripgrep 官方 仓库","cls":"zh-code","channel":"searxng","count":0,"ms":6510,"quality":0,"evidence":"ok:0 直连失败(fetch failed) + wsl 兜底失败；来自缓存"}
+{"q":"arXiv JitRL implementation","cls":"en-academic-id","channel":"duckduckgo","count":9,"ms":2346,"quality":2,"evidence":"#1 arXiv abs #2 arXiv html #3 GitHub 官方 #5 OpenReview + 多篇解读，全部相关"}
+{"q":"arXiv JitRL implementation","cls":"en-academic-id","channel":"parallel","count":10,"ms":2352,"quality":1,"evidence":"含 arXiv/GitHub，但 #1 JigsawRL #5 JiT #7 JustRL #9 JustImageTransformer 属同名混淆，4/10 无关"}
+{"q":"arXiv JitRL implementation","cls":"en-academic-id","channel":"searxng","count":10,"ms":3158,"quality":2,"evidence":"#1/#2/#3 arXiv 版本页 #5 GitHub + 多篇第三方解读，无同名混淆"}
+{"q":"ComfyUI 更新日志 版本","cls":"zh-tech","channel":"duckduckgo","count":10,"ms":1054,"quality":2,"evidence":"#1 docs.comfy.org/zh/changelog 官方 #2 官方更新页 #7 github releases 官方；#5/#6/#10 第三方"}
+{"q":"ComfyUI 更新日志 版本","cls":"zh-tech","channel":"parallel","count":10,"ms":2630,"quality":1,"evidence":"官方 docs.comfy.org 落在 #4/#5/#9 不在前3；#1 comfyui.org 是 SEO 标题堆；#2/#3 有具体版本号 0.38.0/0.24.0"}
+{"q":"ComfyUI 更新日志 版本","cls":"zh-tech","channel":"searxng","count":0,"ms":15008,"quality":0,"evidence":"冷启超时 deadline(15000ms) 本次第二次遇到；同通道上一轮 ok:10@1657ms 可用性不稳定"}
+{"q":"MMD 模型 下载 资源","cls":"zh-resource","channel":"duckduckgo","count":10,"ms":1655,"quality":2,"evidence":"#1 爱给网 #2 模之屋(aplaybox 主流平台) #7 迪威模型 均为资源站直击所需"}
+{"q":"MMD 模型 下载 资源","cls":"zh-resource","channel":"parallel","count":10,"ms":3589,"quality":1,"evidence":"#1 CSDN 博客 #2 tstorage 网盘列表 #3 风云游戏网 #4 疑似假 org，噪声高于 ddg"}
+{"q":"MMD 模型 下载 资源","cls":"zh-resource","channel":"searxng","count":10,"ms":1657,"quality":2,"evidence":"#1 爱给网 #4 模之屋 #6/#7 迪威 #9 贴吧汇总帖，资源站齐全且含人工汇总"}
+{"q":"WSL2 配置 代理 不生效","cls":"zh-tech-community","channel":"duckduckgo","count":10,"ms":1495,"quality":2,"evidence":"#1/#3 CSDN 带具体方案 #2/#6 知乎 #5 ningh.net 指南 #10 v2ex；无官方域但内容贴合"}
+{"q":"WSL2 配置 代理 不生效","cls":"zh-tech-community","channel":"parallel","count":10,"ms":1871,"quality":2,"evidence":"#5 github microsoft/WSL issue #12015 精确命中根因 #3 learn.microsoft.com 官方 #1 dowww 知名教程站"}
+{"q":"WSL2 配置 代理 不生效","cls":"zh-tech-community","channel":"searxng","count":0,"ms":6790,"quality":0,"evidence":"ok:0 直连失败(fetch failed)，本批次第三次网络失败"}
+{"q":"obfs4 网桥 配置 tor","cls":"en-tech","channel":"duckduckgo","count":10,"ms":1112,"quality":1,"evidence":"仅 #2 community.torproject.org 为官方，其余为 php.cn/CSDN/个人博客二手教程"}
+{"q":"obfs4 网桥 配置 tor","cls":"en-tech","channel":"parallel","count":10,"ms":7778,"quality":2,"evidence":"官方占 7/10：support.torproject.org x4 + forum.torproject.org + community.torproject.org + manpages.ubuntu.com；但耗时最慢"}
+{"q":"obfs4 网桥 配置 tor","cls":"en-tech","channel":"searxng","count":10,"ms":2433,"quality":2,"evidence":"#1 support.torproject.org 官方 #7 support.torproject.org 官方，其余为二手教程"}
+{"q":"postgres 索引 优化 慢查询","cls":"zh-tech","channel":"duckduckgo","count":10,"ms":1137,"quality":1,"evidence":"#1~#10 全为 CSDN/腾讯云/阿里云/掘金/个人博客，无官方域"}
+{"q":"postgres 索引 优化 慢查询","cls":"zh-tech","channel":"parallel","count":10,"ms":6478,"quality":2,"evidence":"#4/#5/#8 postgresql.org 官方文档 #3 github digoal/blog 深度技术 #6 postgis.net 官方"}
+{"q":"postgres 索引 优化 慢查询","cls":"zh-tech","channel":"searxng","count":0,"ms":15015,"quality":0,"evidence":"冷启超时 deadline(15000ms)，本批第四次"}
+{"q":"pandas read parquet 报错","cls":"en-tech","channel":"duckduckgo","count":10,"ms":2069,"quality":2,"evidence":"#1 pandas.pydata.org 官方 API #8 官方 2.0 旧版 #10 stackoverflow #4 CSDN 报错案例"}
+{"q":"pandas read parquet 报错","cls":"en-tech","channel":"parallel","count":0,"ms":1002,"quality":0,"evidence":"ok:0@1002ms 秒回 0 条——parallel 首次出现本现象，形态与 ddg 的重试后 5.3s 不同"}
+{"q":"pandas read parquet 报错","cls":"en-tech","channel":"searxng","count":10,"ms":1586,"quality":1,"evidence":"#1/#2 CSDN 报错解决 #3 runoob 教程 #4 百度 comate，官方源少"}
+{"q":"docker compose 端口 冲突 解决","cls":"zh-tech-community","channel":"duckduckgo","count":10,"ms":1187,"quality":1,"evidence":"全为 CSDN/raybyte/labex/腾讯云/comate，无官方域"}
+{"q":"docker compose 端口 冲突 解决","cls":"zh-tech-community","channel":"parallel","count":10,"ms":3664,"quality":2,"evidence":"#1/#2/#7/#8 github.com/docker/compose issues #9/#10 forums.docker.com，官方 issue 直击根因"}
+{"q":"docker compose 端口 冲突 解决","cls":"zh-tech-community","channel":"searxng","count":0,"ms":7249,"quality":0,"evidence":"ok:0 直连失败(fetch failed) + wsl 兜底失败，来自缓存"}
+{"q":"ffmpeg 合并 音视频 命令","cls":"en-tech","channel":"duckduckgo","count":10,"ms":1320,"quality":1,"evidence":"全为 CSDN/博客园/知乎/51CTO/腾讯云，无官方域"}
+{"q":"ffmpeg 合并 音视频 命令","cls":"en-tech","channel":"parallel","count":0,"ms":1015,"quality":0,"evidence":"ok:0@1015ms 秒回 0 条——第二次出现，与 Q9 pandas 的 1002ms 同形态"}
+{"q":"ffmpeg 合并 音视频 命令","cls":"en-tech","channel":"searxng","count":10,"ms":2563,"quality":1,"evidence":"CSDN/腾讯云/知乎/百度 comate/华为云，无官方域"}
