@@ -23,7 +23,7 @@
 
 ## 能力
 
-**行为侧（无工具）**：纯决策层（`src/policy.ts`），由调用方喂入状态与经验，返回候选动作的加权。
+**工具面：无**（纯行为插件）。行为侧是一个纯决策层（`src/policy.ts`），由调用方喂入状态与经验，返回候选动作的加权。
 
 > ⚠ 与 `mechanism-fit-validation` 技能的关系：本插件是该技能 §3「纯函数层先行」的产物——决策逻辑无 IO、无随机（同输入必同输出），可离线单测。
 
@@ -52,7 +52,9 @@ cd self-plugins/dsh-experience-policy && npm test
 
 ## 配置
 
-见源码 `Config`。**无必填项**。
+| 项 | 默认 | 说明 |
+|---|---|---|
+| （见源码 `Config`） | — | 本插件**无必填项**；缺省即按纯决策层工作（经验数据由调用方持有并喂入） |
 
 ## 落盘与自证
 
@@ -80,6 +82,7 @@ cd self-plugins/dsh-experience-policy && npm test   # = node --test tests/*.test
 
 ## 相关文档
 
+- ⚠ **本插件暂无 `semantic.md`**（未建语义文档）——契约以上面「设计要点」与源码为准；补文档是待办。
 - 中心仓：[alice-digital-life](https://github.com/jonah791/alice-digital-life)（本插件归 **认知层**）
 - 相关技能：`mechanism-fit-validation`（机制适配性验证 · 本插件是其「纯函数层先行」的产物）
 - 论文锚：JitRL（test-time policy optimization，零梯度）
